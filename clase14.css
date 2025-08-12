@@ -1,0 +1,12 @@
+
+.nuevo {
+    background: yellowgreen;
+    align-items: center;
+    text-align: center;
+}
+.img {
+    border-radius: 30px;
+    display: flex;
+    flex-wrap: wrap;
+}
+/* primero se pregunta por el estado de los archivos
